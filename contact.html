@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact - SheFair</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin:0; background:white; }
+
+        /* Header with banner image */
+        header {
+    position: relative;
+    text-align: center;
+    color: white;
+    height: 200px; /* keep the same for all pages */
+    background: url('banner.jpg') no-repeat center center;
+    background-size: cover;
+}
+
+/* Dark overlay */
+header::before {
+    content: '';
+    position: absolute;
+    top:0; left:0;
+    width:100%; height:100%;
+    background-color: rgba(0,0,0,0.4);
+    z-index:1;
+}
+
+/* Force content inside header into consistent positions */
+header .logo {
+    width: 80px;
+    display: block;
+    margin: 15px auto 10px; /* top margin controls distance from top */
+    position: relative;
+    z-index: 2;
+}
+
+header h1 {
+    margin: 5px 0;
+    font-size: 2em;
+    position: relative;
+    z-index: 2;
+}
+
+header p {
+    margin: 0;
+    font-size: 1em;
+    position: relative;
+    z-index: 2;
+}
+
+        .logo { width: 80px; display: block; margin: 20px auto 10px; }
+
+        nav { background:#4E5FF0; padding:10px; text-align:center; }
+        nav a { color:white; margin:10px; text-decoration:none; font-weight:bold; }
+
+        section { padding:20px; }
+
+        footer { background:#29A3F0; color:white; text-align:center; padding:10px; position:fixed; bottom:0; width:100%; }
+
+        h1 a { color:white; text-decoration:none; }
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="logo.png" alt="Logo" class="logo">
+    <h1><a href="index.html">SheFair</a></h1>
+    <p>By David Martinez, Angelo Maturel</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="info.html">Information</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<section>
+    <h2>Contact Us</h2>
+    <p>If you have questions, want to get involved, or need support, reach out to us:</p>
+
+    <ul>
+        <li>Email: shefair@gmail.com</li>
+        <li>Instagram: @SheFairOfficial</li>
+        <li>TikTok: @SheFairOfficial</li>
+        <li>YouTube: SheFair</li>
+    </ul>
+
+    <h3>Support & Feedback</h3>
+    <p>We welcome feedback and suggestions from our users to improve the platform and create a better experience for women everywhere.</p>
+</section>
+
+<footer>
+    <p>© 2026 SheFair</p>
+</footer>
+
+</body>
+</html>
